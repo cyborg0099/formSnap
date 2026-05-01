@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Give us your feedback",
+    "description": "We would love to hear your thoughts.",
+    "fields": [
+      {
+        "id": "1",
+        "type": "rating",
+        "label": "How would you rate our platform?",
+        "required": true
+      },
+      {
+        "id": "2",
+        "type": "textarea",
+        "label": "Any additional comments?",
+        "placeholder": "Tell us more...",
+        "required": false
+      }
+    ],
+    "appearance": {
+      "primaryColor": "#0ea5e9",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "fontFamily": "Inter",
+      "position": "bottom-right",
+      "buttonLabel": "Send Feedback",
+      "thankYouMessage": "Thank you for your feedback!"
+    },
+    "id": "af31494d-e074-4be9-af70-2d11f45ea321",
+    "createdAt": "2026-05-01T14:20:41.119Z"
+  }
+]
